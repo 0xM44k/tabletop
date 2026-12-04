@@ -1,0 +1,22 @@
+{
+  "source": "MITRE ATT&CK Enterprise v20.1",
+  "notice": "© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.",
+  "techniques": {
+    "T1078": "Valid Accounts",
+    "T1098.003": "Additional Cloud Roles",
+    "T1114.003": "Email Forwarding Rule",
+    "T1119": "Automated Collection",
+    "T1190": "Exploit Public-Facing Application",
+    "T1199": "Trusted Relationship",
+    "T1213": "Data from Information Repositories",
+    "T1486": "Data Encrypted for Impact",
+    "T1490": "Inhibit System Recovery",
+    "T1498": "Network Denial of Service",
+    "T1530": "Data from Cloud Storage",
+    "T1534": "Internal Spearphishing",
+    "T1550.001": "Application Access Token",
+    "T1593.003": "Code Repositories",
+    "T1621": "Multi-Factor Authentication Request Generation",
+    "T1657": "Financial Theft"
+  }
+}
